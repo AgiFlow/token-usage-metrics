@@ -1,0 +1,115 @@
+{
+  "experimentName": "data-analysis",
+  "methodName": "otcp-code-approach",
+  "sessionName": "session-2",
+  "timestamp": "2025-11-16T08:24:06.937Z",
+  "duration": "266.19s",
+  "durationMs": 266190,
+  "apiCalls": 14,
+  "totalInputTokens": 36,
+  "totalOutputTokens": 3906,
+  "totalTokens": 3942,
+  "callSummary": [
+    {
+      "timestamp": "2025-11-16T08:19:49.988Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 2,
+      "outputTokens": 415,
+      "totalTokens": 417,
+      "duration": "1531ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:19:53.113Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 5,
+      "outputTokens": 89,
+      "totalTokens": 94,
+      "duration": "1980ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:19:57.214Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 2,
+      "outputTokens": 1081,
+      "totalTokens": 1083,
+      "duration": "1551ms",
+      "stopReason": "end_turn"
+    },
+    {
+      "timestamp": "2025-11-16T08:20:20.683Z",
+      "duration": "2113ms"
+    },
+    {
+      "timestamp": "2025-11-16T08:20:24.461Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 5,
+      "outputTokens": 130,
+      "totalTokens": 135,
+      "duration": "1565ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:20:45.736Z",
+      "duration": "2054ms"
+    },
+    {
+      "timestamp": "2025-11-16T08:20:49.199Z",
+      "duration": "2768ms"
+    },
+    {
+      "timestamp": "2025-11-16T08:21:08.109Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 5,
+      "outputTokens": 1782,
+      "totalTokens": 1787,
+      "duration": "1552ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:21:15.699Z",
+      "duration": "2274ms"
+    },
+    {
+      "timestamp": "2025-11-16T08:21:18.911Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 4,
+      "outputTokens": 91,
+      "totalTokens": 95,
+      "duration": "1692ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:21:22.105Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 5,
+      "outputTokens": 90,
+      "totalTokens": 95,
+      "duration": "1748ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:21:24.898Z",
+      "duration": "1981ms"
+    },
+    {
+      "timestamp": "2025-11-16T08:22:07.402Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 5,
+      "outputTokens": 130,
+      "totalTokens": 135,
+      "duration": "1652ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:22:13.806Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 3,
+      "outputTokens": 98,
+      "totalTokens": 101,
+      "duration": "2049ms",
+      "stopReason": "tool_use"
+    }
+  ]
+}

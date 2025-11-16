@@ -1,0 +1,27 @@
+{
+  "name": "claude-instrument",
+  "version": "1.0.0",
+  "description": "Node.js instrumentation for Claude Code to capture API responses",
+  "main": "claude-test.js",
+  "scripts": {
+    "test": "node claude-test.js",
+    "start": "node claude-test.js",
+    "clean-data": "node clean-data.js",
+    "compare-sessions": "node sessions-comparison.js",
+    "compare-approaches": "node approaches-comparison.js"
+  },
+  "keywords": [
+    "claude",
+    "instrumentation",
+    "logging",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-pty": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

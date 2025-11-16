@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "one-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@agiflowai/one-mcp",
+        "mcp-serve",
+        "--config",
+        "./mcp-config.yaml"
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+network.log
+
+# Data directories
+raw-data/
+
+# Output files
+output/
+*.jpg
+*.jpeg
+*.svg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# MCP and UTCP
+.utcp_cache/
+.mcp_cache/
+
+# Experiment outputs
+experiments/**/output/
+experiments/**/*.png
+experiments/**/*.jpg
+experiments/**/*.jpeg
+experiments/**/*.svg
+experiments/**/*.json
+!experiments/**/package.json
+!experiments/**/.mcp.json
+!experiments/**/.utcp_config.json
+!experiments/**/mcp-config.yaml
+
+# Agent outputs (scripts, analysis results, etc.)
+experiments/**/*.py
+experiments/**/*.js
+!experiments/**/server.js
+!experiments/**/start-server.sh
+experiments/**/*.ts
+experiments/**/*.csv
+!experiments/**/shared/sample-data.csv
+
+# NPM global cache
+.npm/
+
+raw-data/

@@ -1,0 +1,20 @@
+{
+  "name": "data-analysis-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for data analysis and visualization",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "keywords": [
+    "mcp",
+    "data-analysis",
+    "visualization"
+  ],
+  "author": "",
+  "license": "MIT"
+}

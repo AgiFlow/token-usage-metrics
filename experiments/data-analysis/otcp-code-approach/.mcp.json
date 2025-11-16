@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "code-mode": {
+      "command": "npx",
+      "args": ["@utcp/mcp-bridge"],
+      "env": {
+        "UTCP_CONFIG_FILE": ".utcp_config.json"
+      }
+    }
+  }
+}

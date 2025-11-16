@@ -1,0 +1,76 @@
+{
+  "experimentName": "data-analysis",
+  "methodName": "code-skill-approach",
+  "sessionName": "session-3",
+  "timestamp": "2025-11-16T08:05:02.365Z",
+  "duration": "102.26s",
+  "durationMs": 102257,
+  "apiCalls": 8,
+  "totalInputTokens": 26,
+  "totalOutputTokens": 2049,
+  "totalTokens": 2075,
+  "callSummary": [
+    {
+      "timestamp": "2025-11-16T08:03:30.630Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 2,
+      "outputTokens": 420,
+      "totalTokens": 422,
+      "duration": "1975ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:03:35.963Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 2,
+      "outputTokens": 991,
+      "totalTokens": 993,
+      "duration": "1375ms",
+      "stopReason": "end_turn"
+    },
+    {
+      "timestamp": "2025-11-16T08:03:42.626Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 6,
+      "outputTokens": 336,
+      "totalTokens": 342,
+      "duration": "2330ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:04:02.193Z",
+      "duration": "1881ms"
+    },
+    {
+      "timestamp": "2025-11-16T08:04:13.663Z",
+      "duration": "2625ms"
+    },
+    {
+      "timestamp": "2025-11-16T08:04:16.852Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 6,
+      "outputTokens": 90,
+      "totalTokens": 96,
+      "duration": "1676ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:04:19.936Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 6,
+      "outputTokens": 109,
+      "totalTokens": 115,
+      "duration": "1453ms",
+      "stopReason": "tool_use"
+    },
+    {
+      "timestamp": "2025-11-16T08:04:25.850Z",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputTokens": 4,
+      "outputTokens": 103,
+      "totalTokens": 107,
+      "duration": "1602ms",
+      "stopReason": "tool_use"
+    }
+  ]
+}

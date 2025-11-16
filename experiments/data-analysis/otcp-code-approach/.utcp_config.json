@@ -1,0 +1,19 @@
+{
+  "manual_call_templates": [
+    {
+      "name": "data_analysis",
+      "call_template_type": "mcp",
+      "config": {
+        "mcpServers": {
+          "optimized": {
+            "transport": "stdio",
+            "command": "node",
+            "args": [
+              "../mcp-approach-optimized/server.js"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

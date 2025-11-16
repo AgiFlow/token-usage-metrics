@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "data-analysis-optimized": {
+      "command": "node",
+      "args": [
+        "/Users/vuongngo/workspace/tool-metrics/experiments/data-analysis/mcp-approach-optimized/server.js"
+      ]
+    }
+  }
+}

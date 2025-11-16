@@ -1,0 +1,7 @@
+mcpServers:
+  data-analysis-optimized:
+    command: node
+    args:
+      - ../mcp-approach-optimized/server.js
+    config:
+      instruction: "Optimized data analysis and visualization tools using file paths"

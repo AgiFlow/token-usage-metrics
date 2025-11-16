@@ -1,0 +1,21 @@
+{
+  "name": "data-analysis-mcp-server-optimized",
+  "version": "1.0.0",
+  "description": "Optimized MCP server for data analysis - file-path based to reduce token usage",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "keywords": [
+    "mcp",
+    "data-analysis",
+    "visualization",
+    "optimized"
+  ],
+  "author": "",
+  "license": "MIT"
+}

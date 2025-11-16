@@ -1,0 +1,101 @@
+id,name,department,salary,performance_score,years_experience,location
+1,Bailey Rodriguez,Operations,120046,3.9,9,San Francisco
+2,Bailey Evans,Product,101796,3.6,3,Austin
+3,Emerson Anderson,HR,103668,4.2,15,Seattle
+4,Parker Nelson,Finance,116675,3.1,3,New York
+5,Cameron Foster,Finance,140885,4.0,10,Seattle
+6,Emerson Underwood,Finance,127218,3.6,4,New York
+7,Hayden Smith,Sales,108437,4.3,11,Austin
+8,Emerson Quinn,Product,177722,4.6,12,Chicago
+9,Bailey Quinn,Marketing,119796,3.8,8,San Francisco
+10,Cameron Xu,Product,114738,3.5,10,San Francisco
+11,Avery Davis,Sales,158930,4.0,12,Austin
+12,Finley Valdez,Finance,103997,2.7,2,Seattle
+13,Noah Perry,Sales,116328,3.5,2,New York
+14,Ellis Cooper,Finance,111271,3.9,8,Chicago
+15,Lane Quinn,Engineering,130929,3.9,11,Chicago
+16,Gray Quinn,Operations,124174,4.0,8,Austin
+17,Val Martinez,Finance,134803,4.2,9,San Francisco
+18,Hayden Williams,Product,178613,4.4,15,Austin
+19,Ivy Xu,Marketing,87992,3.4,2,Chicago
+20,Dakota Hill,Finance,115167,4.2,14,New York
+21,Quinn Xu,HR,75775,3.5,4,Austin
+22,Quinn O'Brien,Product,161684,4.0,11,Austin
+23,Tatum Young,Sales,99322,3.2,3,Chicago
+24,Frankie Jackson,Marketing,100837,3.7,6,Austin
+25,Finley Rodriguez,Product,128332,3.4,1,Chicago
+26,Casey King,Marketing,75705,2.9,2,Seattle
+27,Avery Davis,Operations,100384,4.4,13,Austin
+28,Hayden Underwood,Product,141356,4.5,10,Chicago
+29,Ellis Garcia,HR,86559,3.3,1,Seattle
+30,Blake Miller,Finance,110447,4.0,5,Austin
+31,Indigo Underwood,Sales,146531,4.4,12,Austin
+32,Jordan Underwood,Finance,149396,4.2,10,Chicago
+33,Jordan Lopez,Finance,129319,4.4,12,Boston
+34,Ivy Cooper,Marketing,114470,4.0,5,Denver
+35,Gray Young,Engineering,134006,4.0,7,Seattle
+36,Winter Underwood,Operations,124507,3.5,9,Denver
+37,Parker Adams,HR,92236,3.8,12,Austin
+38,Nico Green,Marketing,90992,3.5,5,New York
+39,Tatum Nelson,Engineering,134539,4.1,10,San Francisco
+40,Hayden Taylor,HR,70024,3.4,3,Seattle
+41,Indigo Hill,Finance,118464,4.5,12,San Francisco
+42,Kai Nguyen,Marketing,128617,3.9,9,Chicago
+43,Jules Quinn,Engineering,87386,2.9,1,San Francisco
+44,Oakley Smith,Operations,86994,3.1,4,Boston
+45,Noah Harris,Sales,84858,3.0,0,Boston
+46,Morgan Lee,Finance,135783,3.1,5,Denver
+47,Cameron O'Brien,Operations,91470,4.0,5,San Francisco
+48,Quinn Dixon,Sales,80578,3.1,3,Boston
+49,River Perry,Operations,132466,4.1,11,Denver
+50,Reese Brown,Engineering,122222,4.7,12,Chicago
+51,Jules Young,HR,85880,3.3,6,Chicago
+52,Finley Fisher,Operations,107944,4.7,13,Chicago
+53,Oakley Kumar,Engineering,80079,3.4,1,Seattle
+54,Nico Quinn,Marketing,120028,4.0,9,New York
+55,Max Xu,Marketing,81375,3.3,5,Boston
+56,Ellis King,Operations,88361,3.7,5,Boston
+57,Bailey Davis,Product,120084,3.7,8,Seattle
+58,Alex Ivanov,Finance,108707,4.4,10,Seattle
+59,Kai Owens,Marketing,128410,3.2,6,Seattle
+60,Logan Fisher,Engineering,135253,3.9,7,Denver
+61,Lane Lee,Engineering,145883,3.6,9,Chicago
+62,Hayden Martinez,Finance,93784,4.1,7,Chicago
+63,Oakley Quinn,HR,136271,4.2,14,New York
+64,Alex Cooper,HR,62177,3.0,3,Boston
+65,Quinn Cooper,Finance,122793,3.0,4,Chicago
+66,Jordan Ivanov,Finance,102190,3.6,11,Denver
+67,Max Rodriguez,Marketing,155313,4.6,13,Boston
+68,Tatum Lee,Finance,143564,4.8,14,San Francisco
+69,Taylor Smith,Marketing,92514,3.1,2,Seattle
+70,Logan Cooper,HR,83905,3.4,3,Austin
+71,Gray Evans,Finance,132397,4.0,10,Chicago
+72,Lane Xu,HR,74215,3.2,4,New York
+73,Kennedy Perry,Operations,100114,3.4,3,Chicago
+74,Alex Martinez,Sales,148021,4.1,13,Denver
+75,River Zhang,Marketing,91358,3.1,3,Denver
+76,Bailey Lopez,Finance,104497,3.9,12,Seattle
+77,Jordan Baker,Marketing,105795,3.2,7,San Francisco
+78,Skylar Smith,Product,169027,3.6,9,San Francisco
+79,Logan King,Sales,134138,4.3,12,Seattle
+80,Jordan Nguyen,Finance,92965,3.8,7,Seattle
+81,Glenn Hill,Sales,141445,4.1,11,Chicago
+82,Hayden Lee,Product,126425,4.1,8,San Francisco
+83,Quinn Cooper,Engineering,80550,2.5,0,Denver
+84,Kennedy Lee,Operations,105735,3.4,6,Boston
+85,Morgan Jones,Operations,85768,2.7,1,Chicago
+86,Peyton Hill,HR,70799,3.6,4,Austin
+87,Avery Lee,Product,163385,4.0,12,New York
+88,Harper Williams,Engineering,113534,2.7,2,Chicago
+89,Parker Davis,HR,87380,3.5,1,Austin
+90,Tatum Jones,Sales,102235,2.9,1,Boston
+91,Jordan Jones,Product,133130,2.8,2,Denver
+92,Noah Nguyen,Operations,99901,3.9,7,Boston
+93,Kai Valdez,Sales,126287,3.9,12,Chicago
+94,Drew Jones,HR,120875,4.4,11,Austin
+95,Skylar Perry,Product,156580,3.5,9,New York
+96,Bailey Cooper,Sales,152024,4.5,13,San Francisco
+97,Val Garcia,Finance,160774,4.6,12,Chicago
+98,Casey Clark,Sales,131492,4.4,13,Chicago
+99,Parker O'Brien,Marketing,106849,3.7,9,San Francisco
+100,River Jackson,Marketing,166777,4.7,15,Austin
